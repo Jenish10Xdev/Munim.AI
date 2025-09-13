@@ -1,4 +1,5 @@
-const express = require('express');
+import express from 'express';
+
 const router = express.Router();
 
 // Default allowed categories
@@ -34,4 +35,4 @@ router.post('/', (req, res) => {
     res.json({ allowedCategories });
 });
 
-module.exports = router;
+export default router;
